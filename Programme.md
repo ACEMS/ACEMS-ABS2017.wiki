@@ -15,7 +15,7 @@
 > * Presentation 1: TBC
 > * Presentation 2: TBC
 > * Presentation 3: TBC
-> * Presentation 4: TBC
+
      
 12:45 Questions & Open Discussion    
 1:00 Lunch   
