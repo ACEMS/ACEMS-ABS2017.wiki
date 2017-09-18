@@ -5,9 +5,9 @@
 10:00 Welcome & Introduction    
 10.15 Icebreaker    
 10.30 ABS Methodologies Division Presentations 
-> * Presentation 1: 
-> * Presentation 2: 
-> * Presentation 3: 
+> * Presentation 1: TBC   
+> * Presentation 2: TBC   
+> * Presentation 3: TBC   
     
 11:15 Questions & Open Discussion      
 11:30 Morning Tea   
