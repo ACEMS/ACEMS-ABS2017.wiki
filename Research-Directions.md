@@ -1,4 +1,4 @@
-The following document summarises current and future Methodology Division (MD) research into key themes and directions. We broadly align these themes with the strategic priorities, capabilities, challenges and opportunities described in the ABS Corporate Plan.    
+The following summarises current and future Methodology Division (MD) research into key themes and directions. We broadly align these themes with the strategic priorities, capabilities, challenges and opportunities described in the ABS Corporate Plan.    
    
 The ABS is undergoing a comprehensive transformation covering the areas of infrastructure, environment, strategy, governance, people and culture. This is in response to drivers that include growing customer expectations, the need for greater efficiency and innovation, and the dynamic information environment in which the ABS now operates. The ABS MD research program is informed by these drivers and the related  ABS strategic priorities which are:
 
