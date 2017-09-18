@@ -2,26 +2,27 @@ The following document summarises current and future Methodology Division (MD) r
    
 The ABS is undergoing a comprehensive transformation covering the areas of infrastructure, environment, strategy, governance, people and culture. This is in response to drivers that include growing customer expectations, the need for greater efficiency and innovation, and the dynamic information environment in which the ABS now operates. The ABS MD research program is informed by these drivers and the related  ABS strategic priorities which are:
 
-**DELIVER HIGH QUALITY STATISTICS**   
-> Continue to deliver quality timely statistics on important matters.    
-> Maximise the value of public data though integration and improved access.   
+DELIVER HIGH QUALITY STATISTICS 
+* Continue to deliver quality timely statistics on important matters.    
+* Maximise the value of public data though integration and improved access.   
 
-**STRENGTHEN OUR PARTNERSHIPS**   
-> Engage and partner to build statistical solutions and capability.  
-> Reduce the burden on respondents and protect the confidentiality of information provided.   
+STRENGTHEN OUR PARTNERSHIPS   
+* Engage and partner to build statistical solutions and capability.  
+* Reduce the burden on respondents and protect the confidentiality of information provided.   
 
-**DRIVE HIGH PERFORMANCE**   
-> Innovate to facilitate more agile and efficient outcomes.   
-> Use technology wisely to transform our infrastructure and processes.   
-> Promote a high performance culture.    
+DRIVE HIGH PERFORMANCE   
+* Innovate to facilitate more agile and efficient outcomes.   
+* Use technology wisely to transform our infrastructure and processes.   
+* Promote a high performance culture.    
 
 
 With the above in mind we categorise the relevant research projects in MD into the following three themes: 
+   
 1. Sustainability - reduce costs and respondent burden and improve responsiveness
 2. Provide new products and services
 3. Maintain quality and manage risk   
 
-Underpinning  and implicit in each of these themes is the need to innovate and make stronger use of new technologies and methods. While we assign research projects to a single category, projects may reflect aspects of more than one theme. 
+Underpinning and implicit in each of these themes is the need to innovate and make stronger use of new technologies and methods. While we assign research projects to a single category, projects may reflect aspects of more than one theme. 
 
 ### Research Theme 1 
 **Sustainability - reduce costs and respondent burden and improve responsiveness.**   
