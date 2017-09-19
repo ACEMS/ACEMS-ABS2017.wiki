@@ -7,5 +7,6 @@ This workshop will be held on October 17th in Canberra, and aims to explore pote
 Please feel free to contact [Jessie Roberts](https://acems.org.au/our-people/jessie-roberts) if you have any questions.
 
 ## News & Updates. 
-> Register to attend the workshops here - https://www.eventbrite.com/e/acems-abs-collaborative-research-workshop-the-next-generation-of-official-statistics-tickets-37796386008 
+> Register to attend the workshops here - https://www.eventbrite.com/e/acems-abs-collaborative-research-workshop-the-next-generation-of-official-statistics-tickets-37796386008    
+   
 > jump over to the [Issues](https://github.com/ACEMS/ACEMS-ABS2017/issues) page to add some research ideas to the discussion board. 
