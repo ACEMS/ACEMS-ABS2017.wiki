@@ -1,4 +1,4 @@
-The ABS Methodology Division (MD) provides support and performs applied research into the mathematical and statistical methods that underpin ABS outputs. It is comprised of two branches - Methodology Transformation Branch and Statistical Methodology Branch. 
+The ABS Methodology Division (MD) provides support for and performs applied research into the mathematical and statistical methods that underpin ABS outputs. It is comprised of two branches - Methodology Transformation Branch and Statistical Methodology Branch. 
 
 Methodology Transformation Branch (MTB) develops and deploys new analytical techniques, procedures and products for traditional and emerging data sources, and it provides a specialist analytical service to producers and users of social, economic, environmental and demographic statistics within the ABS and in other government agencies. 
 
