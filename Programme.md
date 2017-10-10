@@ -12,8 +12,8 @@
 11:15 Questions & Open Discussion      
 11:30 Morning Tea   
 11:45 ACEMS Presentations 
-> * Presentation 1: TBC
-> * Presentation 2: TBC
+> * Presentation 1: Linkage TBC
+> * Presentation 2: Symbolic Data Analysis TBC
 > * Presentation 3: TBC
 
      
