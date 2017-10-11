@@ -13,8 +13,8 @@
 11:15 Questions & Open Discussion      
 11:30 Morning Tea   
 11:45 ACEMS Presentations 
-> * Presentation 1: Linkage TBC
-> * Presentation 2: Symbolic Data Analysis TBC
+> * *Presentation 1:* Data Linkage (TBC)
+> * Presentation 2: Extracting More Value from Confidentialised Tabular Data (Jarod Lee)
 > * Presentation 3: Time Series State Space Models, Use of the Blade data set and Panel Data Analysis, and Spatial Temporal Models (Robert Kohn) 
 
    
