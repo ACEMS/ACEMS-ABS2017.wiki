@@ -20,6 +20,6 @@
 12:45 Questions & Open Discussion    
 1:00 Lunch   
 2:00 Engagement Options & Data Access  
-2:15 Group Discussions - establishing projects  
+2:15 Group Discussions - Exploring Projects
 3:30 Afternoon Tea, Wrap-up & Next Steps   
 4:00 Close 
