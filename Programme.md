@@ -1,3 +1,6 @@
+## Venue 
+2A103 Giblin conference room, ABS house, Belconnen. [Google Pin](https://www.google.com.au/maps/place/Australian+Bureau+of+Statistics/@-35.240611,149.0658723,17z/data=!3m1!4b1!4m5!3m4!1s0x6b17ad700d175e01:0xe58a2af66c0aea65!8m2!3d-35.240611!4d149.068061)    
+
 ## DRAFT Programme - TBC
 
 09.30 Arrival and coffee   
