@@ -22,4 +22,4 @@
 2:00 Engagement Options & Data Access  
 2:15 Group Discussions - establishing projects  
 3:30 Afternoon Tea, Wrap-up & Next Steps   
-4:00-6:00 Drinks @ 
+4:00 Close 
