@@ -7,10 +7,10 @@ This workshop will be held on October 17th in Canberra, and aims to explore pote
 Please feel free to contact [Jessie Roberts](https://acems.org.au/our-people/jessie-roberts) if you have any questions.
 
 ## News & Updates. 
-1. **VENUE CHANGE ** New Venue is : 
->2A103 Giblin conference room, ABS house
->45 Benjamin Way
->Belconnen
+1. **VENUE CHANGE** New Venue is : 
+>2A103 Giblin Conference Room, ABS house   
+>45 Benjamin Way   
+>Belconnen   
 
 2. Register to attend the workshops here - https://www.eventbrite.com/e/acems-abs-collaborative-research-workshop-the-next-generation-of-official-statistics-tickets-37796386008    
    
