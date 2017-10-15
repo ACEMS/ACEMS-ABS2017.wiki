@@ -9,7 +9,7 @@ Please feel free to contact [Jessie Roberts](https://acems.org.au/our-people/jes
 ## News & Updates. 
 1. **VENUE CHANGE** New Venue is : 
 >2A103 Giblin Conference Room, ABS house   
->45 Benjamin Way   
+>[45 Benjamin Way](https://www.google.com.au/maps/place/Wilson+Parking+-+ABS+House/@-35.2411957,149.066328,17z/data=!4m8!1m2!2m1!1sABS+house+45+Benjamin+Way+Belconnen!3m4!1s0x6b17ad7aa3bb8e2f:0xedc3871b2dad77e8!8m2!3d-35.241645!4d149.068549)   
 >Belconnen   
 
 2. Register to attend the workshops here - https://www.eventbrite.com/e/acems-abs-collaborative-research-workshop-the-next-generation-of-official-statistics-tickets-37796386008    
